@@ -14,9 +14,8 @@
 
 ### `~/ongoing_projects`
 
-🎮 **DevVault**  
-`current project`
-(https://devvault.hmiranda.com.br)
+🎮 [**DevVault**](https://devvault.hmiranda.com.br) | `current project`
+
 
 Platform for game automation, developing tools and automation solutions for multiple online games.
 
