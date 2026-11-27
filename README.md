@@ -20,7 +20,7 @@
 
 Platform for game automation, developing tools and automation solutions for multiple online games.
 
-🏢 **Sul Agenda**  
+🏢 **Blue ERP**  
 `business management system`
 
 Custom management platform for scheduling, fleet operations, inventory and technical service workflows.
